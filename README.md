@@ -12,6 +12,7 @@ A skill is a reusable instruction set — a Markdown file that tells Claude how 
 |-------|-------------|----------|
 | [fivetran-connector-builder](skills/fivetran-connector-builder/) | Build production-ready Fivetran custom connectors using the Connector SDK v2+. Generates `connector.py`, `configuration.json`, `README.md`, pytest harness, and the pre-submission gate script. | Data engineers building custom Fivetran integrations |
 | [fivetran-connector-sdk-submission](skills/fivetran-connector-sdk-submission/) | End-to-end workflow for submitting a connector to the official `fivetran/fivetran_connector_sdk` repo. Covers 29 compliance checks, credential scrubbing, live debug evidence, and per-thread reviewer response. | Anyone contributing to the Fivetran Connector SDK examples repo |
+| [se-qbr-deck-builder](skills/se-qbr-deck-builder/) | Builds a branded, infographic-style Fivetran QBR (Quarterly Business Review) Google Slides deck for SE account reviews. Researches each account via the FivetranKnowledge MCP (Gong, Zendesk, Jira, Salesforce), combines it with SE-provided context, and outputs a 4–5 slide deck to Google Drive. | SEs preparing QBR/MBR account reviews for management |
 
 More skills coming as they are built and hardened.
 
